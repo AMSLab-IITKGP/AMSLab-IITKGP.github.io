@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amslab-iitkgp.github.io/sitemap.xml
